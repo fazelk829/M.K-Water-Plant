@@ -41,3 +41,63 @@
 .about-text p{
     font-size: 17px;
 }
+
+/* Mobile Responsive Fixes */
+@media (max-width: 768px) {
+    /* Carousel Mobile Fix */
+    .carousel-item>.carousel-caption {
+        bottom: 80px !important;
+    }
+    
+    .carousel-item>.carousel-caption h5 {
+        font-size: 18px !important;
+    }
+    
+    .carousel-item>.carousel-caption p {
+        font-size: 14px !important;
+        width: 90% !important;
+    }
+    
+    /* Section Padding Mobile Fix */
+    .section-padding {
+        padding: 50px 0 !important;
+    }
+    
+    /* About Section Mobile Fix */
+    .about-text {
+        padding-top: 20px;
+    }
+    
+    .about-text h2 {
+        width: 100% !important;
+        font-size: 20px !important;
+    }
+    
+    .about-text p {
+        font-size: 14px !important;
+    }
+    
+    /* Layout Mobile Fix */
+    .col-4, .col-8 {
+        width: 100% !important;
+    }
+}
+
+/* Small Mobile Fixes */
+@media (max-width: 576px) {
+    .carousel-item>.carousel-caption {
+        bottom: 50px !important;
+    }
+    
+    .carousel-item>.carousel-caption h5 {
+        font-size: 16px !important;
+    }
+    
+    .carousel-item>.carousel-caption p {
+        font-size: 12px !important;
+    }
+    
+    .section-padding {
+        padding: 30px 0 !important;
+    }
+}
